@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>DJ Website with Loader</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+
+<body>
+
+    <!-- LOADER -->
+    <div id="loader">
+        <div class="vinyl"></div>
+    </div>
+
+    <!-- MAIN CONTENT  -->
+    <div id="content">
+
+        <header>
+            DJ BEATS • Official Website
+        </header>
+
+        <!-- NAVIGATION MENU -->
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>DJ Thunder Beats</h1>
+                <p>Bringing Energy, Vibes & Unforgettable Music to Your Events</p>
+                <a href="#booking" class="hero-btn">Book Now</a>
+            </div>
+        </section>
+
+
+        <!-- SOUND SAMPLES SECTION -->
+        <section class="samples" id="samples">
+            <h2>Sound Samples 🎵</h2>
+
+            <div class="track">
+                <h3>🔥 EDM Drop Mix</h3>
+                <audio controls>
+                    <source src="sample1.mp3" type="audio/mp3">
+                </audio>
+            </div>
+
+            <div class="track">
+                <h3>🎧 Club Beat Sample</h3>
+                <audio controls>
+                    <source src="sample2.mp3" type="audio/mp3">
+                </audio>
+            </div>
+
+            <div class="track">
+                <h3>💥 Bass Boost Mix</h3>
+                <audio controls>
+                    <source src="sample3.mp3" type="audio/mp3">
+                </audio>
+            </div>
+
+        </section>
+
+        <!-- Booking Form Section -->
+        <section class="booking" id="booking">
+            <h2>Book Your Event</h2>
+
+            <form class="booking-form">
+                <div class="form-group">
+                    <label>Your Name</label>
+                    <input type="text" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="Enter your phone number" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Event Date</label>
+                    <input type="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea placeholder="Tell us about your event" rows="4"></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Submit Booking</button>
+            </form>
+        </section>
+
+    </div>
+
+    <!-- Customer Reviews Section -->
+    <section class="reviews" id="reviews">
+        <h2>What Clients Say</h2>
+
+        <div class="review-container">
+
+            <div class="review-card">
+                <img src="https://i.pravatar.cc/80?img=12" alt="client">
+                <h3>Rohan Singh</h3>
+                <p class="stars">★★★★★</p>
+                <p class="message">
+                    Amazing DJ! He made our wedding super memorable. Everyone loved the music.
+                </p>
+            </div>
+
+            <div class="review-card">
+                <img src="https://i.pravatar.cc/80?img=25" alt="client">
+                <h3>Neha Sharma</h3>
+                <p class="stars">★★★★★</p>
+                <p class="message">
+                    Fantastic mixing and lighting setup! Truly professional and friendly.
+                </p>
+            </div>
+
+            <div class="review-card">
+                <img src="https://i.pravatar.cc/80?img=33" alt="client">
+                <h3>Aditya Verma</h3>
+                <p class="stars">★★★★☆</p>
+                <p class="message">
+                    Great performance at our college fest! Loved the energy and beats.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Event Gallery Section -->
+
+    <section class="gallery " id="gallery">
+        <h2>Event Gallery</h2>
+
+        <div class="gallery-container">
+
+            <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=800&q=80"
+                alt="dj event">
+
+            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=800&q=80"
+                alt="crowd">
+
+            <img src="https://images.unsplash.com/photo-1521334884684-d80222895322?auto=format&fit=crop&w=800&q=80"
+                alt="dj console">
+
+            <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=800&q=80"
+                alt="dj lights">
+
+            <img src="https://images.unsplash.com/photo-1487180144351-b8472da7d491?auto=format&fit=crop&w=800&q=80"
+                alt="party crowd">
+
+            <img src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=800&q=80"
+                alt="concert">
+        </div>
+    </section>
+
+
+    <!-- Floating Contact Buttons -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/916260196325" class="float-btn whatsapp" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+        <a href="https://instagram.com/pbisen_official12" class="float-btn instagram" target="_blank">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="mailto:Prahatibisen89@gmail.com" class="float-btn email">
+            <i class="fa-regular fa-envelope"></i>
+        </a>
+    </div>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop">
+        ↑
+    </a>
+
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h2>DJ NATS 2.0</h2>
+            <p>Feel the music • Feel the vibes 🎧</p>
+
+            <div class="footer-social">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#"><i class="fa-regular fa-envelope"></i></a>
+            </div>
+
+            <p class="footer-copy">
+                © 2025 DJ NATS 2.0 • All Rights Reserved
+            </p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT  -->
+    <script>
+        // hide loader after 3 seconds
+        setTimeout(() => {
+            document.getElementById("loader").style.display = "none";
+            document.getElementById("content").style.display = "block";
+        }, 3000);
+
+        // Show Back to Top Button when scrolled
+        window.onscroll = function () {
+            let topBtn = document.getElementById('back-to-top');
+            if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                topBtn.classList.add('show');
+            } else {
+                topBtn.classList.remove('show');
+            }
+        };
+
+        // Smooth scroll to top on button click
+        document.getElementById('back-to-top').onclick = function (e) {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        };
+
+        function revealElements() {
+            let reveals = document.querySelectorAll('.reveal');
+
+            for (let i = 0; i < reveals.length; i++) {
+                let windowHeight = window.innerHeight;
+                let elementTop = reveals[i].getBoundingClientRect().top;
+                let revealPoint = 80;
+
+                if (elementTop < windowHeight - revealPoint) {
+                    reveals[i].classList.add('active');
+                } else {
+                    reveals[i].classList.remove('active');
+                }
+            }
+        }
+
+        window.addEventListener('scroll', revealElements);
+        window.addEventListener('load', revealElements);
+    </script>
+
+
+</body>
+
+</html>
